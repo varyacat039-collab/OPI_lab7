@@ -25,3 +25,4 @@
 ---
 
 *Repository created as part of Laboratory Work №7.*
+FIT BGTY
